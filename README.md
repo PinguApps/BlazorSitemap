@@ -6,7 +6,7 @@
 
 Write your route once, on the Razor page. This package finds it, fills in the values you provide, and serves an XML sitemap. It handles translations, database-backed pages, modification dates and splitting large sitemaps into smaller files.
 
-For **.NET 10, server-hosted Blazor**, including Interactive Auto. The public namespace is `PinguApps.BlazorSitemap`.
+For **server-hosted Blazor on .NET 10 or later**, including Interactive Auto. The public namespace is `PinguApps.BlazorSitemap`.
 
 For AI-assisted integration, use the [repository skill](skills/setup-blazor-sitemaps/SKILL.md). Workflow maintainers can refer to the [automation reconciliation](docs/github-workflows.md).
 

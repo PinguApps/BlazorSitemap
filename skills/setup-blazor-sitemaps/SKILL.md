@@ -5,7 +5,7 @@ description: Set up or configure XML sitemaps in Blazor using PinguApps.BlazorSi
 
 # Set up / configure sitemaps in Blazor
 
-Target .NET 10 server-hosted Blazor. Use namespace `PinguApps.BlazorSitemap`. The package discovers compiled `RouteAttribute` metadata; it does not scan deployed Razor source or render pages. Standalone WebAssembly requires a hosting endpoint or deployment-generated sitemap. Server trimming/Native AOT is unsupported; normal Auto client trimming is supported.
+For server-hosted Blazor targeting .NET 10 or later, keep the application's existing supported target framework. For example, keep a .NET 11 app on `net11.0`. Use namespace `PinguApps.BlazorSitemap`. The package discovers compiled `RouteAttribute` metadata; it does not scan deployed Razor source or render pages. Standalone WebAssembly requires a hosting endpoint or deployment-generated sitemap. Server trimming/Native AOT is unsupported; normal Auto client trimming is supported.
 
 ## Install and register
 
